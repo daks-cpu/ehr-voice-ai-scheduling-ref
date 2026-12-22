@@ -1,0 +1,32 @@
+{
+  "name": "clinical-voice-ai-scheduling-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Devika Agarwal",
+    "url": "https://orcid.org/0009-0000-5007-4532"
+  },
+  "description": "Vendor-neutral open-source companion sandbox and 15-gate conformance suite for EHR-integrated clinical voice AI scheduling.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 43123",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 43123",
+    "test": "vitest run",
+    "conformance": "tsx src/cli/run-gates.ts"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

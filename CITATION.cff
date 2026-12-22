@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "Vendor-Neutral Clinical Voice AI Scheduling Sandbox and 15-Gate Conformance Suite"
+type: software
+authors:
+  - family-names: Agarwal
+    given-names: Devika
+    affiliation: Independent
+    orcid: "https://orcid.org/0009-0000-5007-4532"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-22"
+abstract: >-
+  Open-source companion web sandbox and executable 15-gate conformance suite
+  implementing a vendor-neutral interoperability and safety reference
+  architecture for EHR-integrated clinical voice AI scheduling agents.
+  All patients, providers, slots, and referrals are synthetic.
+keywords:
+  - clinical voice AI
+  - health information interoperability
+  - FHIR
+  - appointment scheduling
+  - patient safety
